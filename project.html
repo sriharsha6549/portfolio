@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>My Simple HTML Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header>
+    <h1>harsha</h1>
+    <p>Junior Web Developer | HTML Enthusiast</p>
+    <nav>
+      <a href="#about">About</a> |
+      <a href="#skills">Skills</a> |
+      <a href="#projects">Projects</a> |
+      <a href="#resume">Resume</a> |
+      <a href="#contact">Contact</a>
+    </nav>
+    <hr />
+  </header>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Hello — I'm harsha, a self-taught web developer who loves building clean,
+      accessible web pages using plain HTML. I enjoy learning new skills and
+      solving problems with simple solutions.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <p>Core skills demonstrated in this project:</p>
+    <ul>
+      <li>Semantic HTML5 (header, nav, main, section, article, footer)</li>
+      <li>Forms and tables</li>
+      <li>Internal links and external links</li>
+      <li>Accessible structure for screen readers</li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <article>
+      <h3>Project: Static Photo Gallery</h3>
+      <p>A simple gallery showing photos. (In a pure-HTML version you'd place <code>&lt;img&gt;</code> tags for each photo.)</p>
+      <p>Demo: <a href="gallery.html" target="_blank" rel="noopener">Open gallery (placeholder)</a></p>
+    </article>
+
+    <article>
+      <h3>Project: Documentation Page</h3>
+      <p>Clean documentation layout using headings, lists and code samples.</p>
+      <p>Demo: <a href="#" aria-disabled="true">Demo link (not implemented)</a></p>
+    </article>
+  </section>
+
+  <!-- Resume (simple table) -->
+  <section id="resume">
+    <h2>Resume (Summary)</h2>
+    <table border="1" cellpadding="6" cellspacing="0" summary="Work and education summary">
+      <caption>Work & Education</caption>
+      <thead>
+        <tr>
+          <th>Year</th>
+          <th>Role / Degree</th>
+          <th>Organization / Institute</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>2024</td>
+          <td>Intern - Web Development</td>
+          <td>Acme Web Studio</td>
+        </tr>
+        <tr>
+          <td>2023</td>
+          <td>B.Sc. in Computer Science</td>
+          <td>State University</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Contact form (HTML only) -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>If you want to reach out, fill this form. (This form is HTML-only and needs a server to work.)</p>
+
+    <form action="#" method="post" aria-label="Contact form">
+      <label for="name">Name:</label><br />
+      <input type="text" id="name" name="name" required /><br /><br />
+
+      <label for="email">Email:</label><br />
+      <input type="email" id="email" name="email" required /><br /><br />
+
+      <label for="message">Message:</label><br />
+      <textarea id="message" name="message" rows="5" cols="40" required></textarea><br /><br />
+
+      <input type="submit" value="Send Message" />
+    </form>
+  </section>
+
+  <hr />
+  <footer>
+    <p>© 2025 harsha — Built with plain HTML</p>
+  </footer>
+
+</body>
+</html>
